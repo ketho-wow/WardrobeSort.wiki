@@ -23,7 +23,7 @@ FileData = {
 * ItemDisplayInfoMaterialRes.db2
 * TextureFileData.db2
 
-Extract the DBC files with CASCExplorer / [LuaCASC](https://www.townlong-yak.com/casc/1.6/) and parse with [DBC Viewer](https://github.com/tomrus88/dbcviewer) / [LuaDBC](https://www.townlong-yak.com/casc/dbc/)
+Extract the DBC files with CASCExplorer / [LuaCASC](https://www.townlong-yak.com/casc/) and parse with [DBC Viewer](https://github.com/tomrus88/dbcviewer) / [LuaDBC](https://www.townlong-yak.com/casc/dbc/)
 
 ...or just download from [bnet.marlam.in DBC browser](https://bnet.marlam.in/dbc.php)
 
