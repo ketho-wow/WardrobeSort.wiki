@@ -62,23 +62,23 @@ end
 ```lua
 
 ItemAppearance = {
-	[38752] = 174557,
+	[27921] = 40376,
 }
 
 ItemDisplayInfo = {
-	[174557] = 61075,
+	[40376] = 15386,
 }
 
 TextureFileData = {
-	[61075] = 252085,
+	[15386] = 137256,
 }
 
 FileData = {
-	[252085] = "helm_misc_bunnyears_a_01lemon",
+	[137256]="cape_blood_a_01gold",
 }
 ```
 ```lua
 VisualID = {
-	[38752] = "helm_misc_bunnyears_a_01lemon",
+	[27921] = "cape_blood_a_01gold",
 }
 ```
