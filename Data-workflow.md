@@ -28,7 +28,7 @@ Extract the DBC files with CASCExplorer / [LuaCASC](https://www.townlong-yak.com
 ...or just download from [bnet.marlam.in DBC browser](https://bnet.marlam.in/dbc.php)
 
 # Map Visual IDs to File Data IDs
-DBC structures seem to be changed randomly every patch
+DBC structures seem to change randomly every patch
 
 Patch 8.0.1:
 ```
