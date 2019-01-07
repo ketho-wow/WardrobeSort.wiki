@@ -5,15 +5,15 @@
 ![](https://i.imgur.com/ARLkdST.png)
 4. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from `debug.log` (with regexes)
 ```
-0137270 B54B53E23C5AAD05 All_WoW item/objectcomponents/cape/cape_cloth_a_02pink.blp
-0137271 0F4C02934A42BAC2 All_WoW item/objectcomponents/cape/cape_cloth_a_02purple.blp
-0137272 97B2338E5BE4D5E2 All_WoW item/objectcomponents/cape/cape_cloth_a_02red.blp
+0137254 9F4B822E37F6BE8F All_WoW item/objectcomponents/cape/cape_blood_a_01black.blp
+0137255 12E45079244BF65C All_WoW item/objectcomponents/cape/cape_blood_a_01blue.blp
+0137256 1CB65339190FE2B5 All_WoW item/objectcomponents/cape/cape_blood_a_01gold.blp
 ```
 ```lua
 FileData = {
-	[137254]="cape_blood_a_01black",
-	[137255]="cape_blood_a_01blue",
-	[137256]="cape_blood_a_01gold",
+	[137254] = "cape_blood_a_01black",
+	[137255] = "cape_blood_a_01blue",
+	[137256] = "cape_blood_a_01gold",
 }
 ```
 
@@ -28,12 +28,21 @@ FileData = {
 2. Or just download from [bnet.marlam.in DBC browser](https://bnet.marlam.in/dbc.php)
 
 # Map Visual IDs to File Data IDs
-DBC structures seem to be changed every patch
+DBC structures seem to be changed randomly every patch
 
 Patch 8.0.1:
 ```
-Item/ObjectComponents: ItemAppearance[1>3] -> ItemDisplayInfo[1>14] -> TextureFileData[4>1] -> FileData
-Item/TEXTURECOMPONENTS: ItemAppearance[1>3] -> ItemDisplayInfoMaterialRes[4>3] -> TextureFileData[4>1] -> FileData
+Item/ObjectComponents:
+	ItemAppearance[1>3]
+	ItemDisplayInfo[1>14]
+	TextureFileData[4>1]
+	FileData
+
+Item/TEXTURECOMPONENTS:
+	ItemAppearance[1>3]
+	ItemDisplayInfoMaterialRes[4>3]
+	TextureFileData[4>1]
+	FileData
 ```
 ```lua
 local dbc = {
