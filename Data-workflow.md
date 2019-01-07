@@ -1,9 +1,8 @@
 # Get File Data IDs
-1. Compile or download [WoW-Tools/CASCExplorer](https://github.com/WoW-Tools/CASCExplorer)
-2. (Optional) Download most recent `listfile.txt` from [wowdev/wow-listfile](https://github.com/wowdev/wow-listfile) or [bnet.marlam.in](https://bnet.marlam.in/listfile.php) and drop into CASCExplorer folder
-3. Run CASCExplorer, open WoW storage, `Tools -> Analyse unknown files`
+1. (Optional) Download most recent `listfile.txt` from [wowdev/wow-listfile](https://github.com/wowdev/wow-listfile) or [bnet.marlam.in](https://bnet.marlam.in/listfile.php) and drop into CASCExplorer folder
+2. Run  [WoW-Tools/CASCExplorer](https://github.com/WoW-Tools/CASCExplorer), open WoW storage, `Tools -> Analyse unknown files`
 ![](https://i.imgur.com/ARLkdST.png)
-4. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from `debug.log` (with regexes)
+3. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from `debug.log` (with regexes)
 ```
 0137254 9F4B822E37F6BE8F All_WoW item/objectcomponents/cape/cape_blood_a_01black.blp
 0137255 12E45079244BF65C All_WoW item/objectcomponents/cape/cape_blood_a_01blue.blp
@@ -24,8 +23,9 @@ FileData = {
 * ItemDisplayInfoMaterialRes.db2
 * TextureFileData.db2
 
-1. Extract the DBC files with CASCExplorer / [LuaCASC](https://www.townlong-yak.com/casc/1.6/) and parse with [DBC Viewer](https://github.com/tomrus88/dbcviewer) / [LuaDBC](https://www.townlong-yak.com/casc/dbc/)
-2. Or just download from [bnet.marlam.in DBC browser](https://bnet.marlam.in/dbc.php)
+Extract the DBC files with CASCExplorer / [LuaCASC](https://www.townlong-yak.com/casc/1.6/) and parse with [DBC Viewer](https://github.com/tomrus88/dbcviewer) / [LuaDBC](https://www.townlong-yak.com/casc/dbc/)
+
+...or just download from [bnet.marlam.in DBC browser](https://bnet.marlam.in/dbc.php)
 
 # Map Visual IDs to File Data IDs
 DBC structures seem to be changed randomly every patch
