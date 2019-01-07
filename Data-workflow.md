@@ -45,6 +45,7 @@ Item/TEXTURECOMPONENTS:
 	FileData
 ```
 ```lua
+-- big tables in separate files
 local dbc = {
 	"ItemAppearance",
 	"ItemDisplayInfo",
@@ -68,6 +69,7 @@ for k, v in pairs(ItemAppearance) do
 end
 
 ```
+Example ID
 ```lua
 
 ItemAppearance = {
