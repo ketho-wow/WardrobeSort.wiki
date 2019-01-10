@@ -2,7 +2,7 @@
 1. (Optional) Download most recent `listfile.txt` from [wowdev/wow-listfile](https://github.com/wowdev/wow-listfile) or [bnet.marlam.in](https://bnet.marlam.in/listfile.php) and drop into CASCExplorer folder
 2. Run  [WoW-Tools/CASCExplorer](https://github.com/WoW-Tools/CASCExplorer), open WoW storage, `Tools -> Analyse Unknown Files`
 ![](https://i.imgur.com/NpDwvBa.png)
-3. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from `debug.log` (with regexes)
+3. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from the generated `debug.log` (with regexes)
 ```
 0137254 9F4B822E37F6BE8F All_WoW item/objectcomponents/cape/cape_blood_a_01black.blp
 0137255 12E45079244BF65C All_WoW item/objectcomponents/cape/cape_blood_a_01blue.blp
