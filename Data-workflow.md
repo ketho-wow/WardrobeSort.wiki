@@ -1,5 +1,5 @@
 # Get File Data IDs
-1. (Optional) Download most recent `listfile.txt` from [wowdev/wow-listfile](https://github.com/wowdev/wow-listfile) or [bnet.marlam.in](https://bnet.marlam.in/listfile.php) and drop into CASCExplorer folder
+1. (Optional) Download most recent `listfile.txt` from [wowdev/wow-listfile](https://github.com/wowdev/wow-listfile) or [bnet.marlam.in](https://bnet.marlam.in/listfile.php) and drop into CASCExplorer folder or select it with `View -> Open list file`
 2. Run  [WoW-Tools/CASCExplorer](https://github.com/WoW-Tools/CASCExplorer), open WoW storage, `Tools -> Analyse Unknown Files`
 ![](https://i.imgur.com/NpDwvBa.png)
 3. Extract File Data IDs (with `ObjectComponents` and `TEXTURECOMPONENTS` in the path) from the generated `debug.log` (with regexes)
