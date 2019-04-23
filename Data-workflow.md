@@ -4,7 +4,7 @@
 * ItemDisplayInfoMaterialRes.db2
 * TextureFileData.db2
 
-You can download them in CSV format from [wow.tools DBC browser](https://wow.tools/dbc/)
+You can download the DBCs and FileData in CSV format from wow.tools [DBC browser](https://wow.tools/dbc/) and [listfile](https://wow.tools/casc/listfile/download/csv)
 
 # Map Visual IDs to File Data IDs
 DBC structures seem to change randomly every patch
