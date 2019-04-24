@@ -7,50 +7,21 @@
 You can download the DBCs and FileData in CSV format from wow.tools [DBC browser](https://wow.tools/dbc/) and [listfile](https://wow.tools/casc/listfile/download/csv)
 
 # Map Visual IDs to File Data IDs
-DBC structures seem to change randomly every patch
-
-Patch 8.0.1:
+ Patch 8.2.0 DBC structures:
 ```
 Item/ObjectComponents:
-	ItemAppearance[1>3]
-	ItemDisplayInfo[1>14]
-	TextureFileData[4>1]
+	ItemAppearance[1>3] ID > ItemDisplayInfoID
+	ItemDisplayInfo[1>13] ID > ModelMaterialResourcesID[0]
+	TextureFileData[3>1] MaterialResourcesID > FileDataID
 	FileData
 
 Item/TEXTURECOMPONENTS:
-	ItemAppearance[1>3]
-	ItemDisplayInfoMaterialRes[4>3]
-	TextureFileData[4>1]
+	ItemAppearance[1>3] ID > ItemDisplayInfoID
+	ItemDisplayInfoMaterialRes[4>3] ItemDisplayInfoID > MaterialResourcesID
+	TextureFileData[3>1] MaterialResourcesID > FileDataID
 	FileData
 ```
 ```lua
--- big tables in separate files
-local dbc = {
-	"ItemAppearance",
-	"ItemDisplayInfo",
-	"ItemDisplayInfoMaterialRes",
-	"TextureFileData",
-	"FileData",
-}
-
-for _, v in pairs(dbc) do
-	require(v)
-end
-
-for k, v in pairs(ItemAppearance) do
-	local dpi = ItemDisplayInfo[v] or ItemDisplayInfoMaterialRes[v]
-	if dpi then
-		local fd = FileData[TextureFileData[dpi]]
-		if fd then
-			print(k, fd)
-		end
-	end
-end
-
-```
-Example ID
-```lua
-
 ItemAppearance = {
 	[27921] = 40376,
 }
@@ -71,4 +42,28 @@ FileData = {
 VisualID = {
 	[27921] = "cape_blood_a_01gold",
 }
+```
+```lua
+-- tables in separate files
+local dbc = {
+	"ItemAppearance",
+	"ItemDisplayInfo",
+	"ItemDisplayInfoMaterialRes",
+	"TextureFileData",
+	"FileData",
+}
+
+for _, v in pairs(dbc) do
+	require(v)
+end
+
+for k, v in pairs(ItemAppearance) do
+	local displayInfo = ItemDisplayInfo[v] or ItemDisplayInfoMaterialRes[v]
+	if displayInfo then
+		local fd = FileData[TextureFileData[displayInfo]]
+		if fd then
+			print(k, fd)
+		end
+	end
+end
 ```
