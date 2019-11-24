@@ -1,3 +1,6 @@
+# Implementation
+https://github.com/Ketho/WoWtoolsParser/blob/master/examples/ItemAppearance.lua
+
 # Download DBC files
 * ItemAppearance.db2
 * ItemDisplayInfo.db2
