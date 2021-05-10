@@ -1,3 +1,5 @@
+https://wow.tools/help/view.php?id=1
+
 # Implementation
 https://github.com/Ketho/WoWtoolsParser/blob/master/examples/ItemAppearance.lua
 
