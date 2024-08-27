@@ -1,7 +1,8 @@
-https://wow.tools/help/view.php?id=1
+# Finding an item model for a specific item
+https://old.wow.tools/help/view.php?id=1
 
 # Implementation
-https://github.com/Ketho/WoWtoolsParser/blob/master/examples/ItemAppearance.lua
+https://github.com/Ketho/WowpediaDoc/blob/master/Projects/WardrobeSort/ItemAppearance.lua
 
 # Download DBC files
 * ItemAppearance.db2
